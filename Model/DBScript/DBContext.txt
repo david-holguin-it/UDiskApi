@@ -1,0 +1,1 @@
+﻿Scaffold-DbContext "Data Source=serverip; Initial Catalog=UDiskManage; User Id=username; Password=password; Integrated Security=false; Encrypt=True; TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Model/Entity -Context UDiskManageContext -NoOnConfigurin -Force
