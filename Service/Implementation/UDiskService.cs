@@ -185,6 +185,7 @@ namespace UDiskApi.Service.Implementation
 
             _context.Udisks.Add(model);
             _context.SaveChanges();
+
             return Result.Ok("success");
         }
         /// <summary>
